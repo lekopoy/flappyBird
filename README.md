@@ -16,6 +16,7 @@ The original license for the assets is included in the `assets/` folder.
 
 ## Installation
 
+[![Download Game]](https://github.com/lekopoy/flappyBird/releases/download/1.0.0/flappy_bird.zip)
 Download the Zip file and extract it,
 run the executable and press play!
 
