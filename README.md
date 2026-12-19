@@ -16,11 +16,8 @@ The original license for the assets is included in the `assets/` folder.
 
 ## Installation
 
-Install the required dependencies:
-
-```bash
-pip install -r requirements.txt
-```
+Download the Zip file and extract it,
+run the executable and press play!
 
 ## Gameplay
 
